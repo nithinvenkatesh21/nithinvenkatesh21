@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nithinvenkatesh21/nithinvenkatesh21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
+  <img alt="NV-21 GitHub Observatory for nithinvenkatesh21" src="./assets/telemetry-dark.svg" width="100%">
+</picture>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tape-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tape-light.svg">
+  <img alt="Selected systems by nithinvenkatesh21" src="./assets/tape-dark.svg" width="100%">
+</picture>
+
+<br/>
+
+[orderbook](https://github.com/nithinvenkatesh21/orderbook) · [trackforge](https://github.com/nithinvenkatesh21/trackforge) · [trackforge live](https://trackforge-alpha.vercel.app) · [vitalis](https://github.com/nithinvenkatesh21/vitalis) · [moviesstore](https://github.com/nithinvenkatesh21/moviesstore) · [GT Baseball Analytics VIP](https://github.com/GT-Baseball-Analytics-VIP)
+
+<sub>Self-hosted observatory rendered daily from live GitHub GraphQL telemetry — zero third-party badge servers.</sub>
+
+</div>
